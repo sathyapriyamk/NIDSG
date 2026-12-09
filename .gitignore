@@ -1,0 +1,22 @@
+# Trained machine learning models
+*.pkl
+*.sav
+*.h5
+*.cbm
+
+# CatBoost generated files
+catboost_info/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Generated prediction results
+test_results_with_predictions.csv

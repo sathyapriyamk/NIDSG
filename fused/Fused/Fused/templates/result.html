@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intrusion Detection Results</title>
+
+    <!-- BOOTSTRAP -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- ANIMATE CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <!-- FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #000000, #1a1a1a, #2c2c2c);
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            text-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+text-align:left;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.85;
+
+        }
+
+        /* Glass Table Container */
+        .table-container {
+ color: #ffff;
+            background: rgba(255, 45, 45, 0.6);
+            backdrop-filter: blur(12px);
+            padding: 25px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+            transition: 0.3s;
+        }
+
+        .table-container:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 35px rgba(0, 255, 255, 0.35);
+        }
+
+        /* Neon Button */
+        .neon-btn {
+            font-size: 1.2rem;
+            padding: 12px 30px;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ff00aa, #00eaff);
+            color: #000;
+            font-weight: 600;
+            border: none;
+            box-shadow: 0 0 15px #ff00ff, 0 0 25px #00eaff;
+            transition: 0.3s;
+        }
+
+        .neon-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px #ff00ff, 0 0 40px #00eaff;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body colour="red">
+
+    <div class="container mt-5" color="red">
+
+        <!-- Title -->
+        <h1 class="text-center animate__animated animate__fadeInDown">
+            Intrusion Detection Results
+        </h1>
+        <p class="text-center subtitle animate__animated animate__fadeInUp">
+            Below are the predicted intrusion types:
+        </p>
+
+        <!-- Results Table -->
+        <div class="table-container table-responsive animate__animated animate__fadeInUp"  ; color= "white">
+            {{ tables|safe }}
+        </div>
+
+        <!-- Upload Another File -->
+        <div class="text-center mt-4">
+            <a href="/" class="neon-btn animate__animated animate__pulse animate__infinite">
+                Upload Another File
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center">
+            <p>&copy; 2026 Intrusion Detection System — All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
