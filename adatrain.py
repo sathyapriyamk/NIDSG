@@ -23,7 +23,7 @@ y = data['Attack Type']
 categorical_columns = X.select_dtypes(include=['object']).columns
 numerical_columns = X.select_dtypes(include=['float64']).columns
 
-# Preprocess categorical columns (e.g., apply Label Encoding)
+# Preprocess categorical columns ( apply Label Encoding)
 for col in categorical_columns:
     label_encoder = LabelEncoder()
     X[col] = label_encoder.fit_transform(X[col])
@@ -31,7 +31,7 @@ for col in categorical_columns:
 # Initialize StandardScaler
 scaler = StandardScaler()
 
-# Preprocess numerical columns (e.g., apply Standardization)
+# Preprocess numerical columns ( apply Standardization)
 X[numerical_columns] = scaler.fit_transform(X[numerical_columns])
 
 # Save the trained scaler
